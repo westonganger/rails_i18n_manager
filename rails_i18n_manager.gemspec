@@ -29,7 +29,7 @@ Gem::Specification.new do |spec|
   end
 
   spec.add_development_dependency "sqlite3"
-  spec.add_development_dependency "rspec-rails"
+  spec.add_development_dependency "rspec-rails", ">= 4"
   spec.add_development_dependency "rspec-html-matchers"
   spec.add_development_dependency "factory_bot_rails"
   spec.add_development_dependency "database_cleaner"
